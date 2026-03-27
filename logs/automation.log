@@ -1,0 +1,236 @@
+2026-03-26 18:23:23 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:23:27 [main] INFO  utilities.ConfigReader - Properties file loaded successfully
+2026-03-26 18:23:27 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:23:52 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:23:52 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:23:52 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:23:59 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:24:03 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:24:03 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:24:05 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:24:27 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:24:30 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:24:30 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:24:35 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:24:39 [main] INFO  pages.PIMPage - Clicked Add button
+2026-03-26 18:24:42 [main] INFO  pages.PIMPage - Entered first name: Tejas
+2026-03-26 18:24:43 [main] INFO  pages.PIMPage - Entered middle name: Michael
+2026-03-26 18:24:43 [main] INFO  pages.PIMPage - Entered last name: Dole
+2026-03-26 18:24:43 [main] INFO  pages.PIMPage - Clicked Save button
+2026-03-26 18:24:54 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:24:54 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:24:56 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:25:13 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:25:14 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:25:14 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:25:22 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:25:29 [main] INFO  pages.PIMPage - Clicked edit on first employee row
+2026-03-26 18:25:31 [main] INFO  pages.PIMPage - Edited first name to: UpdatedName
+2026-03-26 18:25:33 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:25:33 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:25:35 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:25:48 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:25:48 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:25:48 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:25:56 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:26:19 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:26:19 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:26:21 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:26:38 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:26:39 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:26:39 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:26:45 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:26:48 [main] INFO  pages.PIMPage - Clicked Add button
+2026-03-26 18:26:50 [main] INFO  pages.PIMPage - Clicked Save button
+2026-03-26 18:26:52 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:26:52 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:26:54 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:27:05 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:27:06 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:27:06 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:27:12 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:27:15 [main] INFO  pages.PIMPage - Selected dropdown option: HR Manager
+2026-03-26 18:27:15 [main] INFO  pages.PIMPage - Selected job title: HR Manager
+2026-03-26 18:27:26 [main] WARN  pages.PIMPage - Dropdown option not found: Engineering
+2026-03-26 18:27:26 [main] INFO  pages.PIMPage - Selected sub unit: Engineering
+2026-03-26 18:27:26 [main] INFO  pages.PIMPage - Clicked Search button
+2026-03-26 18:27:49 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:27:49 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:27:50 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:28:16 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:28:17 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:28:17 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:28:24 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:28:37 [main] WARN  pages.PIMPage - Export button not found, trying alternate xpath
+2026-03-26 18:28:47 [main] ERROR pages.PIMPage - Export button not found
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(@class,'oxd-button')]//i[contains(@class,'bi-download')]/.."}
+  (Session info: chrome=146.0.7680.165)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [642e86c904c5c62f1b475bd73dbb917f, findElement {using=xpath, value=//button[contains(@class,'oxd-button')]//i[contains(@class,'bi-download')]/..}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\Yogesh\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58965}, goog:processID: 7952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58965/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 642e86c904c5c62f1b475bd73dbb917f
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350) ~[selenium-remote-driver-4.18.1.jar:?]
+	at pages.PIMPage.clickExportCSV(PIMPage.java:568) ~[classes/:?]
+	at tests.PIMTest1.verifyExportFunctionality(PIMTest1.java:131) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+2026-03-26 18:28:48 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:28:48 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:28:49 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:28:59 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:29:02 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:29:02 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:29:05 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:29:10 [main] INFO  pages.PIMPage - Clicked delete on first employee row
+2026-03-26 18:29:10 [main] INFO  pages.PIMPage - Confirmed deletion
+2026-03-26 18:29:10 [main] INFO  pages.PIMPage - Deleted first employee from the list
+2026-03-26 18:29:13 [main] INFO  tests.PIMTest1 - Browser active session closed
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 2026-03-26 18:23:24 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:23:24 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:23:26 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:23:54 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:23:59 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:23:59 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:24:04 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:24:16 [main] INFO  pages.PIMPage - Clicked edit on first employee row
+2026-03-26 18:24:19 [main] INFO  pages.PIMPage - Edited first name to: UpdatedName
+2026-03-26 18:24:20 [main] INFO  pages.PIMPage - Clicked Save button
+2026-03-26 18:24:24 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:24:24 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:24:26 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:25:17 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:25:21 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:25:21 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:25:26 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:25:49 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:25:49 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:25:50 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:26:08 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:26:11 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:26:11 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:26:16 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:26:20 [main] INFO  pages.PIMPage - Clicked Add button
+2026-03-26 18:26:22 [main] INFO  pages.PIMPage - Clicked Save button
+2026-03-26 18:26:25 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:26:25 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:26:26 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:26:40 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:26:43 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:26:43 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:26:47 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:26:50 [main] INFO  pages.PIMPage - Selected dropdown option: HR Manager
+2026-03-26 18:26:50 [main] INFO  pages.PIMPage - Selected job title: HR Manager
+2026-03-26 18:26:51 [main] INFO  pages.PIMPage - Selected dropdown option: Engineering
+2026-03-26 18:26:51 [main] INFO  pages.PIMPage - Selected sub unit: Engineering
+2026-03-26 18:26:51 [main] INFO  pages.PIMPage - Clicked Search button
+2026-03-26 18:27:15 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:27:15 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:27:16 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:27:26 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:27:29 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:27:29 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:27:33 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:27:46 [main] WARN  pages.PIMPage - Export button not found, trying alternate xpath
+2026-03-26 18:27:56 [main] ERROR pages.PIMPage - Export button not found
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(@class,'oxd-button')]//i[contains(@class,'bi-download')]/.."}
+  (Session info: chrome=146.0.7680.165)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [80498f452bf38f0f4a732bad46849107, findElement {value=//button[contains(@class,'oxd-button')]//i[contains(@class,'bi-download')]/.., using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\Yogesh\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64495}, goog:processID: 20448, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64495/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 80498f452bf38f0f4a732bad46849107
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[?:?]
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356) ~[selenium-remote-driver-4.18.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350) ~[selenium-remote-driver-4.18.1.jar:?]
+	at pages.PIMPage.clickExportCSV(PIMPage.java:568) ~[classes/:?]
+	at tests.PIMTest1.verifyExportFunctionality(PIMTest1.java:131) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) ~[testng-7.9.0.jar:7.9.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) ~[testng-7.9.0.jar:7.9.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:819) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestRunner.run(TestRunner.java:619) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.9.0.jar:7.9.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1134) [testng-7.9.0.jar:7.9.0]
+	at org.testng.TestNG.run(TestNG.java:1101) [testng-7.9.0.jar:7.9.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
+2026-03-26 18:27:57 [main] INFO  tests.PIMTest1 - Browser active session closed
+2026-03-26 18:27:57 [main] INFO  tests.PIMTest1 - Starting framework setup for browser: chrome
+2026-03-26 18:27:59 [main] INFO  tests.PIMTest1 - Navigating to configured URL
+2026-03-26 18:28:11 [main] INFO  pages.LoginPage - Entered username
+2026-03-26 18:28:12 [main] INFO  pages.LoginPage - Clicked login button
+2026-03-26 18:28:12 [main] INFO  tests.PIMTest1 - Performed default login process
+2026-03-26 18:28:17 [main] INFO  pages.DashboardPage - Navigated to PIM module
+2026-03-26 18:28:22 [main] INFO  pages.PIMPage - Clicked delete on first employee row
+2026-03-26 18:28:22 [main] INFO  pages.PIMPage - Confirmed deletion
+2026-03-26 18:28:22 [main] INFO  pages.PIMPage - Deleted first employee from the list
+2026-03-26 18:28:26 [main] INFO  tests.PIMTest1 - Browser active session closed
